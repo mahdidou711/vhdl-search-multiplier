@@ -1,0 +1,27 @@
+# ModelSim
+work/
+transcript
+vsim.wlf
+*.wlf
+*.vcd
+modelsim.ini
+
+# Quartus
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+hc_output/
+simulation/
+*.qws
+*.qdf
+*.qar
+*.qsf.bak
+*.sof
+*.pof
+*.rpt
+*.summary
+*.smsg
+*.jdi
+*.done
+PLLJ_PLLSPE_INFO.txt
