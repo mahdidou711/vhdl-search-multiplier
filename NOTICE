@@ -1,0 +1,28 @@
+NOTICE
+
+Third-party RTL
+---------------
+rtl/mult_shift_add.vhd was written by Omar and is published in this
+repository with Omar's permission. It is not covered by the MIT License in
+LICENSE, and this repository grants no further rights over it. Its comments
+were translated into English; the VHDL code is unchanged.
+
+Scope of the MIT License
+------------------------
+The MIT License in LICENSE covers only the contributions of Mehdi Bouama:
+
+  - the search core (rtl/searchx.vhd);
+  - the testbenches (tb/);
+  - the Terasic DE1 wrappers and timing constraints
+    (fpga/de1/*/*_top.vhd, fpga/de1/*/*.sdc);
+  - the ModelSim script (sim/modelsim/);
+  - the documentation.
+
+Quartus project files and vendor material
+-----------------------------------------
+The Quartus II project and settings files (fpga/de1/*/*.qpf,
+fpga/de1/*/*.qsf) remain subject to the applicable Intel/Altera terms.
+
+Parts of the FPGA integration layer trace back to vendor-supplied Terasic DE1
+project material whose redistribution terms have not been verified. The MIT
+License does not cover that material.
