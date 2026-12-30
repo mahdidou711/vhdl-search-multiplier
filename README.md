@@ -16,7 +16,7 @@ and the documentation are by Mehdi Bouama. See [NOTICE](NOTICE).
 
 | Item | Level | Status for this revision |
 | --- | --- | --- |
-| Testbenches (`tb/`) | simulation | included; the ModelSim runner has not been executed |
+| Testbenches (`tb/`) | simulation | both pass in ModelSim-Altera 10.1d (30 December 2026) |
 | Quartus II compilation | synthesis, fitting | not run |
 | Timing analysis | static timing | 50 MHz clock constraint only; no timing report, no Fmax claim |
 | Terasic DE1 | board | not tested |
@@ -208,9 +208,8 @@ fpga/de1/multiplier/   DE1 wrapper and Quartus project for mult_shift_add
 
 ## Limitations
 
-- **ModelSim and Quartus II runs pending.** Neither the ModelSim runner nor the
-  Quartus II compilation has been executed on this revision. Both need a
-  workstation with these tools.
+- **Quartus II run pending.** The Quartus II compilation has not been executed
+  on this revision.
 - **Fixed sizes.** The multiplier is unsigned 8 x 8; the search table is a
   16-entry constant.
 - **No pipeline or bus interface.** One transaction completes before the next
